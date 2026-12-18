@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Risk Analytics | Kunal Sonavane</title>
+<link rel="stylesheet" href="../style.css">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+.dashboard{background:#f3f4f5;padding:55px 0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.metric,.panel{background:#fff;border:1px solid #e1e5e8;padding:20px;border-radius:5px}.metric small{color:#718092;font-size:11px}.metric strong{display:block;font:700 25px Manrope;margin-top:8px}.panel{margin-top:18px}.chart{height:300px}.note{font-size:13px;color:#657282;line-height:1.7}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0}.controls select{padding:10px;border:1px solid #ccd3da;background:white;border-radius:3px}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.chart{height:240px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<nav class="site-nav"><div class="container nav-inner"><a class="wordmark" href="../index.html">KS<span>.</span></a><div class="nav-links" style="display:flex"><a href="../index.html#featured">← Back to portfolio</a></div></div></nav>
+<header class="hero" style="min-height:390px"><div class="container hero-content">
+<div class="eyebrow">FINANCIAL MODELLING · PORTFOLIO ANALYTICS</div>
+<h1 style="font-size:clamp(2.8rem,6vw,4.5rem)">Portfolio Risk<br><em>Analytics Platform</em></h1>
+<p class="hero-copy">A Python and Streamlit portfolio analytics concept for exploring returns, volatility, drawdowns and risk-adjusted performance.</p>
+</div></header>
+<section class="dashboard"><div class="container">
+<div class="section-kicker">INTERACTIVE DEMONSTRATION</div>
+<h2>Portfolio performance <em>monitor.</em></h2>
+<p class="note">All figures on this page are synthetic illustrative demo data. They are not live market prices, investment recommendations or verified backtest results.</p>
+<div class="controls"><label for="asset">Select asset:</label><select id="asset"><option value="portfolio">Sample portfolio</option><option value="tcs">TCS example</option><option value="infy">Infosys example</option></select></div>
+<div class="grid">
+<div class="metric"><small>ILLUSTRATIVE RETURN</small><strong id="return">8.4%</strong></div>
+<div class="metric"><small>ANNUALISED VOLATILITY</small><strong id="vol">16.2%</strong></div>
+<div class="metric"><small>MAX DRAWDOWN</small><strong id="draw">-12.5%</strong></div>
+<div class="metric"><small>SHARPE RATIO</small><strong id="sharpe">0.82</strong></div>
+</div>
+<div class="panel"><h3>Illustrative cumulative portfolio value</h3><div id="performance" class="chart"></div></div>
+<div class="panel"><h3>Illustrative rolling risk profile</h3><div id="risk" class="chart"></div></div>
+<div class="panel"><h3>Methodology</h3>
+<p class="note"><b>Daily return:</b> percentage change in portfolio value between consecutive observations.</p>
+<p class="note"><b>Volatility:</b> standard deviation of returns, annualised using a stated trading-day assumption.</p>
+<p class="note"><b>Maximum drawdown:</b> largest peak-to-trough decline in the value series.</p>
+<p class="note"><b>Sharpe ratio:</b> excess return relative to volatility, using a risk-free-rate assumption.</p>
+</div>
+<div class="panel"><h3>Limitations</h3><p class="note">This dashboard uses generated demonstration series. It does not establish real-world strategy performance, account holdings, future returns or suitability for investment decisions. Replace demo data with validated project data before presenting it as a measured result.</p></div>
+</div></section>
+<footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="../index.html">KS<span>.</span></a><span>© 2026 Kunal Sonavane</span></div></footer>
+<script>
+const sets={
+portfolio:{r:'8.4%',v:'16.2%',d:'-12.5%',s:'0.82',vals:[100,102,101,104,106,103,108,110,109,114,116,113,119,121,118,125]},
+tcs:{r:'11.7%',v:'19.4%',d:'-15.2%',s:'0.97',vals:[100,103,101,105,108,104,110,112,108,115,119,116,121,125,120,130]},
+infy:{r:'7.2%',v:'17.1%',d:'-10.8%',s:'0.68',vals:[100,101,104,103,105,107,106,109,111,108,112,114,113,116,118,117]}
+};
+function draw(key){
+const d=sets[key];
+document.getElementById('return').textContent=d.r;
+document.getElementById('vol').textContent=d.v;
+document.getElementById('draw').textContent=d.d;
+document.getElementById('sharpe').textContent=d.s;
+const dates=d.vals.map((_,i)=>'Period '+(i+1));
+Plotly.react('performance',[{x:dates,y:d.vals,type:'scatter',mode:'lines',line:{color:'#b99a68',width:3},fill:'tozeroy',fillcolor:'rgba(185,154,104,.10)'}],{margin:{t:15,l:45,r:15,b:40},paper_bgcolor:'white',plot_bgcolor:'white',yaxis:{title:'Index value',gridcolor:'#edf0f2'},font:{color:'#536170'}},{responsive:true,displayModeBar:false});
+const risk=d.vals.map((v,i)=>i===0?0:Math.abs((v-d.vals[Math.max(0,i-3)])/d.vals[Math.max(0,i-3)]*100));
+Plotly.react('risk',[{x:dates,y:risk,type:'scatter',mode:'lines',line:{color:'#547a88',width:2}}],{margin:{t:15,l:45,r:15,b:40},paper_bgcolor:'white',plot_bgcolor:'white',yaxis:{title:'Illustrative movement (%)',gridcolor:'#edf0f2'},font:{color:'#536170'}},{responsive:true,displayModeBar:false});
+}
+document.getElementById('asset').addEventListener('change',e=>draw(e.target.value));
+draw('portfolio');
+</script>
+</body></html>
