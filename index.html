@@ -3,73 +3,112 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kunal Sonavane | Data Analyst Portfolio</title>
+  <meta name="theme-color" content="#0b1420" />
+  <meta name="description" content="Kunal Sonavane — Data Analyst focused on financial data, risk analytics, machine learning and intelligent data products." />
+  <title>Kunal Sonavane | Financial Data & Risk Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <nav>
-    <div class="container nav-container">
-      <h1 class="logo">Kunal Sonavane</h1>
+  <div class="topline"></div>
+  <nav class="site-nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="#home">KS<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <div class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="Kunal_Sonavane_Resume.pdf" target="_blank">Resume</a>
-        <a href="https://www.linkedin.com/in/kunalsonavane" target="_blank">LinkedIn</a>
-        <a href="https://github.com/kunal-sonavane" target="_blank">GitHub</a>
+        <a href="#about">Profile</a><a href="#work">Selected work</a>
+        <a href="#capabilities">Capabilities</a><a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
       </div>
     </div>
   </nav>
-
-  <header class="hero">
-    <div class="container">
-      <h2 class="hero-title">Hi, I'm <span>Kunal Sonavane</span></h2>
-      <p class="hero-subtitle">Data Analyst | MSc Big Data Analytics @ St. Xavier's College, Mumbai</p>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="powerbi">
-      <h2>📊 Power BI Dashboard</h2>
-      <p>Here's a look at one of my interactive Power BI dashboards:</p>
-      <img src="powerbi_demo.png" alt="Power BI Dashboard" class="dashboard" />
-    </section>
-
-    <section id="projects" class="projects">
-      <h2>💼 ML & Analytics Projects</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Credit Risk Modeling</h3>
-          <p>XGBoost + SHAP to explain defaults</p>
-          <a href="projects/credit-risk.html" class="btn">View Project</a>
+  <main>
+    <header class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> DATA ANALYST · MUMBAI, INDIA</div>
+        <h1>Turning complex data<br>into <em>clear decisions.</em></h1>
+        <p class="hero-copy">I build data-led solutions across statistical analysis, machine learning and process automation — turning complex information into structured insight and measurable business impact.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore selected work <span>↗</span></a>
+          <a class="button button-quiet" href="Kunal_Sonavane_CV.docx" download target="_blank" rel="noopener">View résumé ↗</a>
         </div>
-        <div class="card">
-          <h3>FX Forecasting</h3>
-          <p>INR/USD prediction using macro & ML</p>
-          <a href="projects/fx-forecast.html" class="btn">View Project</a>
+        <div class="hero-meta">
+          <div><span class="meta-label">FOCUS</span><strong>Financial & Risk Analytics</strong></div>
+          <div><span class="meta-label">TOOLKIT</span><strong>Python · SQL · Machine Learning</strong></div>
+          <div><span class="meta-label">BACKGROUND</span><strong>Statistics · Big Data Analytics</strong></div>
         </div>
-        <div class="card">
-          <h3>Graph Anomaly Detection</h3>
-          <p>AML risk via transaction graphs</p>
-          <a href="projects/graph-anomaly.html" class="btn">View Project</a>
-        </div>
-        <div class="card">
-          <h3>Healthcare Risk Prediction</h3>
-          <p>Heart disease ML classification</p>
-          <a href="projects/healthcare-prediction.html" class="btn">View Project</a>
-        </div>
-        <div class="card">
-          <h3>Market Basket Analysis</h3>
-          <p>Retail pattern mining with Apriori</p>
-          <a href="projects/market-basket.html" class="btn">View Project</a>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </header>
+    <section class="intro-section section-pad" id="about">
+      <div class="container two-column">
+        <div><div class="section-kicker">01 / PROFILE</div><h2>Analytical thinking.<br><em>Practical execution.</em></h2></div>
+        <div class="intro-text">
+          <p class="lead">I'm Kunal Sonavane, a Mumbai-based Data Analyst with an M.Sc. in Big Data Analytics and a B.Sc. in Statistics.</p>
+          <p>At Morningstar Sustainalytics, I designed an automated ESG news-screening layer that reduced the daily volume requiring analyst review by approximately 90%, while maintaining SOP-aligned data quality. My project work spans credit risk, customer churn, healthcare prediction, retail analytics and EV market research.</p>
+          <p>I enjoy making complex workflows easier to understand — whether through a model, a dashboard or a repeatable data pipeline.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/kunalsonavane" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a>
         </div>
       </div>
     </section>
-  </main>
+    <section class="work-section section-pad" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">02 / SELECTED WORK</div><h2>Projects with a <em>business lens.</em></h2></div>
+          <p>Applied analytics, financial modelling and automation — built to solve defined problems.</p>
+        </div>
 
-  <footer>
-    <div class="container">
-      <p>© 2025 Kunal Sonavane </p>
-    </div>
-  </footer>
+        <div class="project-grid">
+          <article class="project-card project-featured"><div class="project-visual visual-credit"><div class="visual-label">CREDIT RISK / 01</div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="visual-caption">PREDICTIVE MODELLING · EXPLAINABLE AI</div></div><div class="project-info"><div class="project-type">MACHINE LEARNING · FINANCIAL RISK</div><h3>Credit Risk Modelling with Explainable AI</h3><p>Built a predictive credit-risk model on banking data, combining classification with explainability to support transparent lending-risk assessment.</p><div class="tag-row"><span>Python</span><span>Machine Learning</span><span>Explainable AI</span></div><a class="project-link" href="projects/credit-risk.html">View case study <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-visual visual-portfolio"><div class="visual-label">CUSTOMER ANALYTICS / 02</div><div class="line-chart"><svg viewBox="0 0 420 150" role="img" aria-label="Illustrative churn trend"><path d="M0 28 C38 35 42 50 78 48 S120 65 150 72 S205 75 235 91 S280 85 315 110 S365 105 420 130" /></svg></div><div class="visual-caption">TELECOM · CHURN PREDICTION</div></div><div class="project-info"><div class="project-type">PREDICTIVE ANALYTICS</div><h3>Customer Churn Prediction</h3><p>Developed an XGBoost model for telecom churn prediction, with retention-strategy simulations to estimate potential loss reduction.</p><div class="tag-row"><span>Python</span><span>XGBoost</span><span>Classification</span></div><a class="project-link" href="projects/customer-churn.html">View case study <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-visual visual-automation"><div class="visual-label">HEALTHCARE ANALYTICS / 03</div><div class="pipeline"><span>HEALTH DATA</span><b>→</b><span>MODELS</span><b>→</b><span>RISK CLASS</span></div><div class="visual-caption">HEART DISEASE · CLASSIFICATION</div></div><div class="project-info"><div class="project-type">MACHINE LEARNING · HEALTHCARE</div><h3>Predictive Modelling in Healthcare</h3><p>Applied SVM and Naive Bayes classification for heart-disease risk, alongside K-Means clustering for patient segmentation.</p><div class="tag-row"><span>SVM</span><span>Naive Bayes</span><span>K-Means</span></div><a class="project-link" href="projects/healthcare-prediction.html">View case study <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-visual visual-fx"><div class="visual-label">RETAIL ANALYTICS / 04</div><div class="fx-symbol">38K<span>+</span></div><div class="visual-caption">TRANSACTIONS · PRODUCT AFFINITY</div></div><div class="project-info"><div class="project-type">EXPLORATORY DATA ANALYSIS</div><h3>Market Basket Analysis</h3><p>Analysed more than 38,000 retail transactions to identify product affinities and opportunities for cross-selling and placement.</p><div class="tag-row"><span>Python</span><span>Association Analysis</span><span>EDA</span></div><a class="project-link" href="projects/market-basket.html">View case study <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-visual visual-aml"><div class="visual-label">MARKET RESEARCH / 05</div><div class="network-art"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="visual-caption">EV · CITY READINESS INDEX</div></div><div class="project-info"><div class="project-type">BUSINESS RESEARCH · SCORING MODEL</div><h3>EV Market Entry Readiness</h3><p>Created a composite readiness score using city-level infrastructure, policy and income indicators to rank Tier-2 Indian cities.</p><div class="tag-row"><span>Data Analysis</span><span>Scoring Model</span><span>Market Research</span></div><a class="project-link" href="projects/ev-market-readiness.html">View case study <span>↗</span></a></div></article>
+        </div>
+        <div class="secondary-work"><span>PROFESSIONAL IMPACT</span><strong>~90% less daily news volume requiring analyst review through an automated screening layer at Morningstar Sustainalytics.</strong></div>
+      </div>
+    </section>
+    <section class="capabilities-section section-pad" id="capabilities">
+      <div class="container"><div class="section-kicker">03 / CAPABILITIES</div>
+        <div class="section-heading"><h2>Tools for turning<br><em>data into direction.</em></h2><p>A practical toolkit spanning data preparation, statistical analysis, modelling and communication.</p></div>
+        <div class="capability-grid">
+          <div class="capability"><span>01</span><h3>Data & Programming</h3><p>Python · SQL · Pandas · NumPy · Data Cleaning · Automation</p></div>
+          <div class="capability"><span>02</span><h3>Analytics & Modelling</h3><p>Statistics · Regression · Classification · Model Evaluation · Explainability</p></div>
+          <div class="capability"><span>03</span><h3>Financial Analytics</h3><p>Credit Risk · Portfolio Metrics · Volatility · Drawdown · ESG Research</p></div>
+          <div class="capability"><span>04</span><h3>Visualisation & Apps</h3><p>Power BI · Matplotlib · Seaborn · Streamlit · Analytical Reporting</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="experience-section section-pad" id="experience">
+      <div class="container two-column">
+        <div><div class="section-kicker">04 / EXPERIENCE & EDUCATION</div><h2>Grounded in research.<br><em>Driven by data.</em></h2></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-date">DECEMBER 2025 – PRESENT</span><h3>Data Analyst · ESG Incident Research</h3><p class="timeline-org">Morningstar Sustainalytics</p><p>Designed an automated news-screening layer that reduced daily incoming news requiring review from approximately 25,000–30,000 articles to 2,500–2,700 — around 90% — while following existing SOPs and data-quality standards.</p></div><div class="timeline-item"><span class="timeline-date">APRIL 2025 – MAY 2025</span><h3>Business Research Analyst Intern</h3><p class="timeline-org">Avlon Global Research</p><p>Built Python web scrapers using BeautifulSoup and Selenium, supported GCC steel-demand forecasting, and conducted regression-based demand and pricing analysis.</p></div>
+          <div class="timeline-item"><span class="timeline-date">POSTGRADUATE</span><h3>MSc · Big Data Analytics</h3><p class="timeline-org">St. Xavier's Autonomous College · CGPA 9.14/10</p></div>
+          <div class="timeline-item"><span class="timeline-date">UNDERGRADUATE</span><h3>BSc · Statistics</h3><p class="timeline-org">Ramnarain Ruia Autonomous College · CGPA 8.31/10</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-panel"><div class="section-kicker">05 / CONTACT</div><h2>Let's make data<br><em>work harder.</em></h2><p>Open to conversations around financial data, risk analytics, research and data-focused opportunities.<br><br>kunalsonavane27@gmail.com · 9867075083</p>
+        <div class="hero-actions"><a class="button button-primary" href="https://www.linkedin.com/in/kunalsonavane" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button button-quiet" href="https://github.com/kunal-sonavane" target="_blank" rel="noopener">Explore GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="#home">KS<span>.</span></a><span>© 2026 Kunal Sonavane</span><span>Built with curiosity &amp; code.</span></div></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
 </body>
 </html>
