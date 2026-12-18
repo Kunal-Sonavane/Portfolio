@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial Job Discovery Automation | Kunal Sonavane</title>
+<link rel="stylesheet" href="../style.css">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+.dashboard{background:#f3f4f5;padding:55px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.metric,.panel{background:white;border:1px solid #e1e5e8;padding:21px;border-radius:5px}.metric small{font-size:11px;color:#718092}.metric strong{display:block;font:700 26px Manrope;margin-top:8px}.panel{margin-top:18px}.chart{height:270px}.note{font-size:13px;color:#657282;line-height:1.7}.status{padding:5px 9px;background:#f2eadb;color:#87693d;font-size:11px;border-radius:3px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.chart{height:230px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<nav class="site-nav"><div class="container nav-inner"><a class="wordmark" href="../index.html">KS<span>.</span></a><div class="nav-links" style="display:flex"><a href="../index.html#featured">← Back to portfolio</a></div></div></nav>
+<header class="hero" style="min-height:390px"><div class="container hero-content">
+<div class="eyebrow">PYTHON · DATA ENGINEERING · AUTOMATION</div>
+<h1 style="font-size:clamp(2.8rem,6vw,4.5rem)">Financial Job<br><em>Discovery Automation</em></h1>
+<p class="hero-copy">A Phase 1 prototype concept for collecting job listings, filtering role information and maintaining structured records for review.</p>
+<div class="hero-actions"><span class="status">Prototype · Phase 1</span></div>
+</div></header>
+<section class="dashboard"><div class="container">
+<div class="section-kicker">PROJECT DASHBOARD</div>
+<h2>Job discovery <em>workflow.</em></h2>
+<p class="note">The charts and records shown here are illustrative demo data to demonstrate a possible reporting interface. They are not live vacancies or actual scraping results.</p>
+<div class="grid" style="margin-top:25px">
+<div class="metric"><small>DEMO LISTINGS</small><strong>120</strong></div>
+<div class="metric"><small>ROLE CATEGORIES</small><strong>06</strong></div>
+<div class="metric"><small>PROJECT STAGE</small><strong>Phase 1</strong></div>
+</div>
+<div class="panel"><h3>Illustrative job categories</h3><div id="roles" class="chart"></div></div>
+<div class="panel"><h3>Illustrative posting trend</h3><div id="trend" class="chart"></div></div>
+<div class="panel">
+<h3>Example job records</h3>
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;font-size:13px;text-align:left">
+<thead><tr><th style="padding:10px;border-bottom:1px solid #ddd">Role</th><th style="padding:10px;border-bottom:1px solid #ddd">Category</th><th style="padding:10px;border-bottom:1px solid #ddd">Location</th><th style="padding:10px;border-bottom:1px solid #ddd">Record type</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid #eee">Data Analyst</td><td>Analytics</td><td>Mumbai</td><td>Illustrative</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #eee">Risk Analyst</td><td>Risk</td><td>Mumbai</td><td>Illustrative</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #eee">Financial Data Analyst</td><td>Financial Data</td><td>Mumbai</td><td>Illustrative</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #eee">Research Analyst</td><td>Research</td><td>Mumbai</td><td>Illustrative</td></tr>
+</tbody></table></div>
+</div>
+<div class="panel">
+<h3>Phase 1 scope</h3>
+<p class="note"><b>Project direction:</b> Workday-focused job discovery, keyword filtering, SQLite storage and duplicate detection.</p>
+<p class="note"><b>Not represented as implemented:</b> resume-to-job matching, automated cover-letter generation, live WhatsApp alerts or a production-ready multi-company job aggregator.</p>
+<p class="note">The dashboard is a presentation mock-up. Connect it to a verified collection pipeline before describing its demo numbers as actual results.</p>
+</div>
+</div></section>
+<footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="../index.html">KS<span>.</span></a><span>© 2026 Kunal Sonavane</span></div></footer>
+<script>
+Plotly.newPlot('roles',[{x:['Data','Risk','Research','Financial Data','BI','Other'],y:[32,24,18,21,15,10],type:'bar',marker:{color:'#b99a68'}}],{margin:{t:15,l:40,r:10,b:50},paper_bgcolor:'white',plot_bgcolor:'white',yaxis:{title:'Demo listing count',gridcolor:'#edf0f2'},font:{color:'#536170'}},{responsive:true,displayModeBar:false});
+Plotly.newPlot('trend',[{x:['Week 1','Week 2','Week 3','Week 4','Week 5','Week 6'],y:[12,18,15,25,22,28],type:'scatter',mode:'lines+markers',line:{color:'#547a88',width:3}}],{margin:{t:15,l:40,r:10,b:40},paper_bgcolor:'white',plot_bgcolor:'white',yaxis:{title:'Demo posting count',gridcolor:'#edf0f2'},font:{color:'#536170'}},{responsive:true,displayModeBar:false});
+</script>
+</body></html>
